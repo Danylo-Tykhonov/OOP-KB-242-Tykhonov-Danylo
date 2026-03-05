@@ -36,6 +36,6 @@ public class task13 {
 
     public static void main(String[] args) {
         int[] a = {18, 1, 3, 6, 7, -5};
-        System.out.println(Arrays.toString(removeLocalMaxima(a))); // [1, 3, 6, -5]
+        System.out.println(Arrays.toString(removeLocalMaxima(a)));
     }
 }

@@ -26,7 +26,6 @@ public class task14 {
         }
     }
 
-    // (необов'язково) тест
     public static void main(String[] args) {
         int[] a = {1, 3, 2, 7, 4};
         cycleSwap(a);
